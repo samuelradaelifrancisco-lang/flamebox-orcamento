@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-flame-500: #f97316;
+  --color-flame-400: #fb923c;
+  --color-flame-600: #ea580c;
+  --color-flame-700: #c2410c;
+  --color-surface: #0a0a0a;
+  --color-surface-2: #141414;
+  --color-surface-3: #1e1e1e;
+  --color-border: #2a2a2a;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface);
+  color: #e5e5e5;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #fb923c, #f97316, #ea580c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-border {
+  box-shadow: 0 0 20px rgba(249, 115, 22, 0.15), inset 0 1px 0 rgba(249, 115, 22, 0.1);
+}
+
+.glow-line {
+  background: linear-gradient(90deg, transparent, #f97316, transparent);
+  height: 1px;
+}
